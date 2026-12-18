@@ -21,7 +21,7 @@ Neuromodulation therapies such as Spinal Cord Stimulation (SCS) and Vagus Nerve 
 
 We propose a novel, **AI-powered, closed-loop neuromodulation system** that integrates SCS and VNS through deep reinforcement learning, specifically **Proximal Policy Optimization (PPO)**. This system uses biosignals from EEG, EMG, and IMU sensors to optimize stimulation parameters in real-time. It addresses limitations of traditional heuristic-based algorithms by providing robust adaptability, noise tolerance, and personalized therapy optimization.
 
-The system outperforms conventional approaches such as TOKEDA in accuracy, latency, energy efficiency, and false positive rate, and demonstrates strong potential for clinical translation.
+This repository holds the design paper and reference material only. The paper reports a simulated comparison against the threshold-based TOKEDA algorithm; the simulation code and data are not included, so those figures cannot be reproduced from here.
 
 ---
 
@@ -106,6 +106,10 @@ Eₜ = I² · R · t_pulse
 
 ## Performance Results
 
+The tables below are copied from the simulation section of the paper (`docs/`). They come from a
+simulation, not from recordings or a hardware prototype, and the code and data that produced them
+are not in this repository, so they are reported figures that cannot be verified here.
+
 ### Comparative Evaluation: TOKEDA vs PPO-Based System
 
 | Attribute | TOKEDA | PPO-Based |
@@ -117,7 +121,7 @@ Eₜ = I² · R · t_pulse
 | False Positive Rate | 6% | 1.5% |
 | Energy Efficiency | Fixed | Optimized |
 
-### Performance Metrics (50 Trials)
+### Performance Metrics (50 Simulated Trials, as reported in the paper)
 
 | Metric | TOKEDA | PPO |
 |--------|--------|-----|
@@ -143,7 +147,6 @@ AI-Closed-Loop-Neuromodulation/
 │   │   └── upper-body-spinal/
 │   └── tourette/
 │       └── osf-archive/
-└── data/
 ```
 
 ---
@@ -168,7 +171,7 @@ AI-Closed-Loop-Neuromodulation/
 
 ## References
 
-1. Moritz et al., "TOKEDA Algorithm for Step Detection in SCI," *Frontiers*, 2020.
+1. Chia R, Zhong H, Vissel B, Edgerton VR, Gad P. "Novel Activity Detection Algorithm to Characterize Spontaneous Stepping During Multimodal Spinal Neuromodulation After Mid-Thoracic Spinal Cord Injury in Rats," *Frontiers in Systems Neuroscience* 13:82, 2020. doi:10.3389/fnsys.2019.00082
 2. Dyke et al., "EEG-Driven VNS in Tourette Syndrome," *OSF Archive*, 2022.
 3. Schulman et al., "Proximal Policy Optimization Algorithms," arXiv:1707.06347, 2017.
 4. Engineer et al., "Targeted Vagus Nerve Stimulation for Neuromodulation," *Nature Biotech*, 2021.
